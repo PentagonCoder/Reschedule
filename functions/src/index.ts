@@ -33,17 +33,57 @@ setGlobalOptions({ maxInstances: 10 });
 
 import { onCall } from "firebase-functions/v2/https";
 import {
-    RescheduleRequest,
-    RescheduleResponse
+  RescheduleRequest,
+  RescheduleResponse
 } from "./types";
 
 import { findSession } from "./sessions";
+
 export const requestReschedule = onCall(
     async (request): Promise<RescheduleResponse> => {
         
-      if (!request.data) {
-        return { success: false, error: "No data provided" };
+      if(!request.auth) {
+        return { success: false, error: "User not authenticated" };
       }
-        
+      
+      const { sessionId, newSlot, reason } = request.data as RescheduleRequest;
+      if (!sessionId || !newSlot || !reason) {
+        return { success: false, error: "Missing required fields" };
+      }
+      try{
+        const session = await findSession(sessionId);
+
+        if (session.userId !== request.auth.uid) {
+          return {
+            success: false,
+            error: "Not authorized to reschedule this session"
+          };
+        }
+
+      }catch (error) {
+        return { success: false, error: "Error processing request" };
+      }
+
+      // this is vailadation of date
+      const selectedSlot = new Date(newSlot);
+      if(Number.isNaN(selectedSlot.getTime())){
+        return {
+          success: false,
+          error: "Invalid date"
+        }
+      }
+
+      const now = new Date();
+      const minimumAllowedTime = new Date(now.getTime() +2*60*60*1000)
+      if(selectedSlot<minimumAllowedTime){
+        return{
+          success: false,
+          error: "Reschedule must be at least 2 hours in advance"
+        }
+      }
+
+      return {
+        success: true
+      }
     }
 );

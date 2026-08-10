@@ -17,5 +17,6 @@ export interface RescheduleResponse {
 
 export interface Session {
   id: string;
+  userId: string;
   datetime: string;
 }

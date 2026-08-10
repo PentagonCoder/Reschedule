@@ -5,6 +5,7 @@ export async function findSession(
 ): Promise<Session> {
   return {
     id: sessionId,
+    userId: "user123",
     datetime: "2026-08-20T10:00:00Z"
   };
 }
