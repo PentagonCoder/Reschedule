@@ -2,6 +2,9 @@
 
 import { useState } from "react";
 import { Session, RescheduleReason, RescheduleRequest, RescheduleResponse } from "../types/session";
+import { httpsCallable } from "firebase/functions";
+import { functions } from "../lib/firebase";
+
 export function SessionCard({ session }: { session: Session }) {
   const [isRescheduleOpen, setIsRescheduleOpen] = useState(false);
   const [newSlot, setNewSlot] = useState("");
