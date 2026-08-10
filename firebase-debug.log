@@ -1,0 +1,376 @@
+[debug] [2026-08-10T19:50:42.360Z] ----------------------------------------------------------------------
+[debug] [2026-08-10T19:50:42.383Z] Command:       /home/goldenharsh/.nvm/versions/node/v22.22.2/bin/node /home/goldenharsh/.nvm/versions/node/v22.22.2/bin/firebase emulators:start --only functions
+[debug] [2026-08-10T19:50:42.384Z] CLI Version:   15.26.0
+[debug] [2026-08-10T19:50:42.384Z] Platform:      linux
+[debug] [2026-08-10T19:50:42.385Z] Node Version:  v22.22.2
+[debug] [2026-08-10T19:50:42.385Z] Detected Agent: unknown
+[debug] [2026-08-10T19:50:42.386Z] Time:          Mon Aug 10 2026 19:50:42 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-08-10T19:50:42.387Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-08-10T19:50:45.621Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-08-10T19:50:45.622Z] > authorizing via signed-in user (harshu33908@gmail.com)
+[info] i  emulators: Starting emulators: functions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: functions"}}
+[debug] [2026-08-10T19:50:45.642Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-08-10T19:50:45.655Z] Write emulator hub locator at /tmp/hub-reschedule-b4092.json
+[debug] [2026-08-10T19:50:45.697Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] ⚠  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, auth, firestore, database, hosting, pubsub, storage, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, auth, firestore, database, hosting, pubsub, storage, dataconnect\u001b[22m"}}
+[debug] [2026-08-10T19:50:45.778Z] defaultcredentials: writing to file /home/goldenharsh/.config/firebase/harshu33908_gmail_com_application_default_credentials.json
+[debug] [2026-08-10T19:50:45.784Z] Setting GAC to /home/goldenharsh/.config/firebase/harshu33908_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to /home/goldenharsh/.config/firebase/harshu33908_gmail_com_application_default_credentials.json"}}
+[debug] [2026-08-10T19:50:45.787Z] Checked if tokens are valid: false, expires at: 1786390870206
+[debug] [2026-08-10T19:50:45.787Z] Checked if tokens are valid: false, expires at: 1786390870206
+[debug] [2026-08-10T19:50:45.788Z] > refreshing access token with scopes: []
+[debug] [2026-08-10T19:50:45.794Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-08-10T19:50:45.794Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-08-10T19:50:46.341Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-08-10T19:50:46.341Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-08-10T19:50:46.360Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/reschedule-b4092/adminSdkConfig [none]
+[debug] [2026-08-10T19:50:47.177Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/reschedule-b4092/adminSdkConfig 200
+[debug] [2026-08-10T19:50:47.178Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/reschedule-b4092/adminSdkConfig {"projectId":"reschedule-b4092","storageBucket":"reschedule-b4092.firebasestorage.app"}
+[info] i  ui: downloading ui-v1.15.0.zip... {"metadata":{"emulator":{"name":"ui"},"message":"downloading ui-v1.15.0.zip..."}}
+[debug] [2026-08-10T19:50:47.227Z] >>> [apiv2][query] GET https://storage.googleapis.com/firebase-preview-drop/emulator/ui-v1.15.0.zip 
+[debug] [2026-08-10T19:50:47.663Z] <<< [apiv2][status] GET https://storage.googleapis.com/firebase-preview-drop/emulator/ui-v1.15.0.zip 200
+[debug] [2026-08-10T19:50:47.663Z] <<< [apiv2][body] GET https://storage.googleapis.com/firebase-preview-drop/emulator/ui-v1.15.0.zip [stream]
+[debug] [2026-08-10T19:50:49.547Z] Data is 3538469
+[debug] [2026-08-10T19:50:49.548Z] [unzip] Entry: client/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-08-10T19:50:49.548Z] [unzip] Processing entry: client/
+[debug] [2026-08-10T19:50:49.548Z] [unzip] mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/
+[debug] [2026-08-10T19:50:49.552Z] [unzip] Entry: client/favicon-16x16.png (compressed_size=293 bytes, uncompressed_size=293 bytes)
+[debug] [2026-08-10T19:50:49.552Z] [unzip] Processing entry: client/favicon-16x16.png
+[debug] [2026-08-10T19:50:49.552Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.553Z] [unzip] Writing file: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/favicon-16x16.png
+[debug] [2026-08-10T19:50:49.555Z] [unzip] Entry: client/safari-pinned-tab.svg (compressed_size=1433 bytes, uncompressed_size=2611 bytes)
+[debug] [2026-08-10T19:50:49.555Z] [unzip] Processing entry: client/safari-pinned-tab.svg
+[debug] [2026-08-10T19:50:49.555Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.556Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/safari-pinned-tab.svg
+[debug] [2026-08-10T19:50:49.560Z] [unzip] Entry: client/favicon.ico (compressed_size=2933 bytes, uncompressed_size=13294 bytes)
+[debug] [2026-08-10T19:50:49.560Z] [unzip] Processing entry: client/favicon.ico
+[debug] [2026-08-10T19:50:49.560Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.561Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/favicon.ico
+[debug] [2026-08-10T19:50:49.563Z] [unzip] Entry: client/index.html (compressed_size=1364 bytes, uncompressed_size=3071 bytes)
+[debug] [2026-08-10T19:50:49.564Z] [unzip] Processing entry: client/index.html
+[debug] [2026-08-10T19:50:49.564Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.564Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/index.html
+[debug] [2026-08-10T19:50:49.567Z] [unzip] Entry: client/android-chrome-192x192.png (compressed_size=2684 bytes, uncompressed_size=2684 bytes)
+[debug] [2026-08-10T19:50:49.567Z] [unzip] Processing entry: client/android-chrome-192x192.png
+[debug] [2026-08-10T19:50:49.567Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.568Z] [unzip] Writing file: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/android-chrome-192x192.png
+[debug] [2026-08-10T19:50:49.569Z] [unzip] Entry: client/apple-touch-icon.png (compressed_size=2123 bytes, uncompressed_size=2152 bytes)
+[debug] [2026-08-10T19:50:49.569Z] [unzip] Processing entry: client/apple-touch-icon.png
+[debug] [2026-08-10T19:50:49.569Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.570Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/apple-touch-icon.png
+[debug] [2026-08-10T19:50:49.572Z] [unzip] Entry: client/android-chrome-512x512.png (compressed_size=5369 bytes, uncompressed_size=5411 bytes)
+[debug] [2026-08-10T19:50:49.572Z] [unzip] Processing entry: client/android-chrome-512x512.png
+[debug] [2026-08-10T19:50:49.572Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.573Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/android-chrome-512x512.png
+[debug] [2026-08-10T19:50:49.576Z] [unzip] Entry: client/manifest.json (compressed_size=245 bytes, uncompressed_size=551 bytes)
+[debug] [2026-08-10T19:50:49.576Z] [unzip] Processing entry: client/manifest.json
+[debug] [2026-08-10T19:50:49.576Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.577Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/manifest.json
+[debug] [2026-08-10T19:50:49.581Z] [unzip] Entry: client/robots.txt (compressed_size=26 bytes, uncompressed_size=26 bytes)
+[debug] [2026-08-10T19:50:49.581Z] [unzip] Processing entry: client/robots.txt
+[debug] [2026-08-10T19:50:49.581Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.582Z] [unzip] Writing file: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/robots.txt
+[debug] [2026-08-10T19:50:49.583Z] [unzip] Entry: client/mstile-150x150.png (compressed_size=2034 bytes, uncompressed_size=2034 bytes)
+[debug] [2026-08-10T19:50:49.584Z] [unzip] Processing entry: client/mstile-150x150.png
+[debug] [2026-08-10T19:50:49.584Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.584Z] [unzip] Writing file: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/mstile-150x150.png
+[debug] [2026-08-10T19:50:49.585Z] [unzip] Entry: client/assets/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-08-10T19:50:49.586Z] [unzip] Processing entry: client/assets/
+[debug] [2026-08-10T19:50:49.586Z] [unzip] mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/
+[debug] [2026-08-10T19:50:49.588Z] [unzip] Entry: client/assets/index-BX-A56oj.js (compressed_size=582089 bytes, uncompressed_size=2092775 bytes)
+[debug] [2026-08-10T19:50:49.588Z] [unzip] Processing entry: client/assets/index-BX-A56oj.js
+[debug] [2026-08-10T19:50:49.588Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets
+[debug] [2026-08-10T19:50:49.589Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/index-BX-A56oj.js
+[debug] [2026-08-10T19:50:49.643Z] [unzip] Entry: client/assets/index-CjB9C900.css (compressed_size=35979 bytes, uncompressed_size=298654 bytes)
+[debug] [2026-08-10T19:50:49.643Z] [unzip] Processing entry: client/assets/index-CjB9C900.css
+[debug] [2026-08-10T19:50:49.643Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets
+[debug] [2026-08-10T19:50:49.644Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/index-CjB9C900.css
+[debug] [2026-08-10T19:50:49.652Z] [unzip] Entry: client/assets/index-BX-A56oj.js.map (compressed_size=2362482 bytes, uncompressed_size=10036679 bytes)
+[debug] [2026-08-10T19:50:49.653Z] [unzip] Processing entry: client/assets/index-BX-A56oj.js.map
+[debug] [2026-08-10T19:50:49.653Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets
+[debug] [2026-08-10T19:50:49.654Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/index-BX-A56oj.js.map
+[debug] [2026-08-10T19:50:49.884Z] [unzip] Entry: client/assets/extensions/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-08-10T19:50:49.884Z] [unzip] Processing entry: client/assets/extensions/
+[debug] [2026-08-10T19:50:49.884Z] [unzip] mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/extensions/
+[debug] [2026-08-10T19:50:49.888Z] [unzip] Entry: client/assets/extensions/default-extension.png (compressed_size=1646 bytes, uncompressed_size=1657 bytes)
+[debug] [2026-08-10T19:50:49.888Z] [unzip] Processing entry: client/assets/extensions/default-extension.png
+[debug] [2026-08-10T19:50:49.888Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/extensions
+[debug] [2026-08-10T19:50:49.888Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/extensions/default-extension.png
+[debug] [2026-08-10T19:50:49.891Z] [unzip] Entry: client/assets/img/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-08-10T19:50:49.891Z] [unzip] Processing entry: client/assets/img/
+[debug] [2026-08-10T19:50:49.891Z] [unzip] mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/img/
+[debug] [2026-08-10T19:50:49.892Z] [unzip] Entry: client/assets/img/database.png (compressed_size=29449 bytes, uncompressed_size=29988 bytes)
+[debug] [2026-08-10T19:50:49.893Z] [unzip] Processing entry: client/assets/img/database.png
+[debug] [2026-08-10T19:50:49.893Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/img
+[debug] [2026-08-10T19:50:49.893Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/img/database.png
+[debug] [2026-08-10T19:50:49.896Z] [unzip] Entry: client/assets/provider-icons/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-08-10T19:50:49.896Z] [unzip] Processing entry: client/assets/provider-icons/
+[debug] [2026-08-10T19:50:49.896Z] [unzip] mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/
+[debug] [2026-08-10T19:50:49.898Z] [unzip] Entry: client/assets/provider-icons/auth_service_saml.svg (compressed_size=575 bytes, uncompressed_size=1226 bytes)
+[debug] [2026-08-10T19:50:49.898Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_saml.svg
+[debug] [2026-08-10T19:50:49.898Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.899Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_saml.svg
+[debug] [2026-08-10T19:50:49.901Z] [unzip] Entry: client/assets/provider-icons/auth_service_phone.svg (compressed_size=261 bytes, uncompressed_size=414 bytes)
+[debug] [2026-08-10T19:50:49.901Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_phone.svg
+[debug] [2026-08-10T19:50:49.901Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.902Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_phone.svg
+[debug] [2026-08-10T19:50:49.904Z] [unzip] Entry: client/assets/provider-icons/auth_service_facebook.svg (compressed_size=289 bytes, uncompressed_size=457 bytes)
+[debug] [2026-08-10T19:50:49.904Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_facebook.svg
+[debug] [2026-08-10T19:50:49.904Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.905Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_facebook.svg
+[debug] [2026-08-10T19:50:49.908Z] [unzip] Entry: client/assets/provider-icons/auth_service_game_center.svg (compressed_size=991 bytes, uncompressed_size=3921 bytes)
+[debug] [2026-08-10T19:50:49.908Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_game_center.svg
+[debug] [2026-08-10T19:50:49.908Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.909Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_game_center.svg
+[debug] [2026-08-10T19:50:49.911Z] [unzip] Entry: client/assets/provider-icons/auth_service_apple.svg (compressed_size=230 bytes, uncompressed_size=334 bytes)
+[debug] [2026-08-10T19:50:49.911Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_apple.svg
+[debug] [2026-08-10T19:50:49.911Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.912Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_apple.svg
+[debug] [2026-08-10T19:50:49.914Z] [unzip] Entry: client/assets/provider-icons/auth_service_github.svg (compressed_size=466 bytes, uncompressed_size=838 bytes)
+[debug] [2026-08-10T19:50:49.915Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_github.svg
+[debug] [2026-08-10T19:50:49.915Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.915Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_github.svg
+[debug] [2026-08-10T19:50:49.917Z] [unzip] Entry: client/assets/provider-icons/auth_service_mslive.svg (compressed_size=203 bytes, uncompressed_size=378 bytes)
+[debug] [2026-08-10T19:50:49.918Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_mslive.svg
+[debug] [2026-08-10T19:50:49.918Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.918Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_mslive.svg
+[debug] [2026-08-10T19:50:49.921Z] [unzip] Entry: client/assets/provider-icons/auth_service_yahoo.svg (compressed_size=577 bytes, uncompressed_size=1182 bytes)
+[debug] [2026-08-10T19:50:49.921Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_yahoo.svg
+[debug] [2026-08-10T19:50:49.922Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.922Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_yahoo.svg
+[debug] [2026-08-10T19:50:49.926Z] [unzip] Entry: client/assets/provider-icons/auth_service_twitter.svg (compressed_size=444 bytes, uncompressed_size=751 bytes)
+[debug] [2026-08-10T19:50:49.926Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_twitter.svg
+[debug] [2026-08-10T19:50:49.926Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.927Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_twitter.svg
+[debug] [2026-08-10T19:50:49.930Z] [unzip] Entry: client/assets/provider-icons/auth_service_play_games.svg (compressed_size=565 bytes, uncompressed_size=1173 bytes)
+[debug] [2026-08-10T19:50:49.930Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_play_games.svg
+[debug] [2026-08-10T19:50:49.930Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.931Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_play_games.svg
+[debug] [2026-08-10T19:50:49.932Z] [unzip] Entry: client/assets/provider-icons/auth_service_email.svg (compressed_size=228 bytes, uncompressed_size=326 bytes)
+[debug] [2026-08-10T19:50:49.932Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_email.svg
+[debug] [2026-08-10T19:50:49.933Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.933Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_email.svg
+[debug] [2026-08-10T19:50:49.935Z] [unzip] Entry: client/assets/provider-icons/auth_service_google.svg (compressed_size=409 bytes, uncompressed_size=720 bytes)
+[debug] [2026-08-10T19:50:49.935Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_google.svg
+[debug] [2026-08-10T19:50:49.936Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.936Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_google.svg
+[debug] [2026-08-10T19:50:49.941Z] [unzip] Entry: client/assets/provider-icons/auth_service_oidc.svg (compressed_size=414 bytes, uncompressed_size=858 bytes)
+[debug] [2026-08-10T19:50:49.942Z] [unzip] Processing entry: client/assets/provider-icons/auth_service_oidc.svg
+[debug] [2026-08-10T19:50:49.942Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons
+[debug] [2026-08-10T19:50:49.942Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/assets/provider-icons/auth_service_oidc.svg
+[debug] [2026-08-10T19:50:49.944Z] [unzip] Entry: client/browserconfig.xml (compressed_size=491 bytes, uncompressed_size=822 bytes)
+[debug] [2026-08-10T19:50:49.944Z] [unzip] Processing entry: client/browserconfig.xml
+[debug] [2026-08-10T19:50:49.944Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.945Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/browserconfig.xml
+[debug] [2026-08-10T19:50:49.947Z] [unzip] Entry: client/favicon-32x32.png (compressed_size=475 bytes, uncompressed_size=475 bytes)
+[debug] [2026-08-10T19:50:49.947Z] [unzip] Processing entry: client/favicon-32x32.png
+[debug] [2026-08-10T19:50:49.947Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client
+[debug] [2026-08-10T19:50:49.948Z] [unzip] Writing file: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/client/favicon-32x32.png
+[debug] [2026-08-10T19:50:49.950Z] [unzip] Entry: server/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-08-10T19:50:49.950Z] [unzip] Processing entry: server/
+[debug] [2026-08-10T19:50:49.950Z] [unzip] mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/server/
+[debug] [2026-08-10T19:50:49.952Z] [unzip] Entry: server/server.mjs.map (compressed_size=217845 bytes, uncompressed_size=944978 bytes)
+[debug] [2026-08-10T19:50:49.952Z] [unzip] Processing entry: server/server.mjs.map
+[debug] [2026-08-10T19:50:49.953Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/server
+[debug] [2026-08-10T19:50:49.953Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/server/server.mjs.map
+[debug] [2026-08-10T19:50:49.973Z] [unzip] Entry: server/server.mjs (compressed_size=276407 bytes, uncompressed_size=933701 bytes)
+[debug] [2026-08-10T19:50:49.973Z] [unzip] Processing entry: server/server.mjs
+[debug] [2026-08-10T19:50:49.973Z] [unzip] else mkdir: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/server
+[debug] [2026-08-10T19:50:49.974Z] [unzip] deflating: /home/goldenharsh/.cache/firebase/emulators/ui-v1.15.0/server/server.mjs
+[info] i  functions: Watching "/home/goldenharsh/reschedule-widget/functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"/home/goldenharsh/reschedule-widget/functions\" for Cloud Functions..."}}
+[debug] [2026-08-10T19:50:50.001Z] Validating nodejs source
+[debug] [2026-08-10T19:50:51.847Z] > [functions] package.json contents: {
+  "name": "functions",
+  "scripts": {
+    "lint": "eslint --ext .js,.ts .",
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "shell": "npm run build && firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^5.12.0",
+    "@typescript-eslint/parser": "^5.12.0",
+    "eslint": "^8.9.0",
+    "eslint-config-google": "^0.14.0",
+    "eslint-plugin-import": "^2.25.4",
+    "firebase-functions-test": "^3.4.1",
+    "typescript": "^6.0.0"
+  },
+  "private": true
+}
+[debug] [2026-08-10T19:50:51.848Z] Building nodejs source
+[debug] [2026-08-10T19:50:51.848Z] Failed to find version of module node: reached end of search path /home/goldenharsh/reschedule-widget/functions/node_modules
+[warn] ⚠  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-08-10T19:50:51.858Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-08-10T19:50:51.871Z] Found firebase-functions binary at '/home/goldenharsh/reschedule-widget/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8440
+
+[debug] [2026-08-10T19:50:53.364Z] Got response from /__/functions.yaml {"endpoints":{"testFunction":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"callableTrigger":{},"entryPoint":"testFunction"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[info] ✔  functions: Loaded functions definitions from source: testFunction. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: testFunction."}}
+[info] ✔  functions[us-central1-testFunction]: http function initialized (http://127.0.0.1:5001/reschedule-b4092/us-central1/testFunction). {"metadata":{"emulator":{"name":"functions"},"message":"\u001b[1mhttp\u001b[22m function initialized (http://127.0.0.1:5001/reschedule-b4092/us-central1/testFunction)."}}
+[debug] [2026-08-10T19:50:56.544Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌───────────┬────────────────┬─────────────────────────────────┐
+│ Emulator  │ Host:Port      │ View in Emulator UI             │
+├───────────┼────────────────┼─────────────────────────────────┤
+│ Functions │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions │
+└───────────┴────────────────┴─────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2026-08-10T19:54:10.445Z] File /home/goldenharsh/reschedule-widget/functions/src/types.ts changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File /home/goldenharsh/reschedule-widget/functions/src/types.ts changed, reloading triggers"}}
+[debug] [2026-08-10T19:54:11.448Z] Validating nodejs source
+[debug] [2026-08-10T19:54:12.568Z] > [functions] package.json contents: {
+  "name": "functions",
+  "scripts": {
+    "lint": "eslint --ext .js,.ts .",
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "shell": "npm run build && firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^5.12.0",
+    "@typescript-eslint/parser": "^5.12.0",
+    "eslint": "^8.9.0",
+    "eslint-config-google": "^0.14.0",
+    "eslint-plugin-import": "^2.25.4",
+    "firebase-functions-test": "^3.4.1",
+    "typescript": "^6.0.0"
+  },
+  "private": true
+}
+[debug] [2026-08-10T19:54:12.568Z] Building nodejs source
+[debug] [2026-08-10T19:54:12.569Z] Failed to find version of module node: reached end of search path /home/goldenharsh/reschedule-widget/functions/node_modules
+[warn] ⚠  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-08-10T19:54:12.572Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-08-10T19:54:12.577Z] Found firebase-functions binary at '/home/goldenharsh/reschedule-widget/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8117
+
+[debug] [2026-08-10T19:54:13.358Z] Got response from /__/functions.yaml {"endpoints":{"testFunction":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"callableTrigger":{},"entryPoint":"testFunction"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[info] ✔  functions: Loaded functions definitions from source: testFunction. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: testFunction."}}
+[debug] [2026-08-10T19:56:57.999Z] File /home/goldenharsh/reschedule-widget/functions/src/sessions.ts changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File /home/goldenharsh/reschedule-widget/functions/src/sessions.ts changed, reloading triggers"}}
+[debug] [2026-08-10T19:56:58.035Z] File /home/goldenharsh/reschedule-widget/functions/src/types.ts changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File /home/goldenharsh/reschedule-widget/functions/src/types.ts changed, reloading triggers"}}
+[debug] [2026-08-10T19:56:58.036Z] File /home/goldenharsh/reschedule-widget/functions/src/index.ts changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File /home/goldenharsh/reschedule-widget/functions/src/index.ts changed, reloading triggers"}}
+[debug] [2026-08-10T19:56:59.088Z] Validating nodejs source
+[debug] [2026-08-10T19:57:09.210Z] checkFunctionsSDKVersion was unable to fetch information from NPM Error: spawnSync npm ETIMEDOUT
+    at Object.spawnSync (node:internal/child_process:1120:20)
+    at Object.spawnSync (node:child_process:902:24)
+    at Function.spawnSync [as sync] (/home/goldenharsh/.nvm/versions/node/v22.22.2/lib/node_modules/firebase-tools/node_modules/cross-spawn/index.js:26:23)
+    at Object.getLatestSDKVersion (/home/goldenharsh/.nvm/versions/node/v22.22.2/lib/node_modules/firebase-tools/lib/deploy/functions/runtimes/node/versioning.js:57:25)
+    at Object.checkFunctionsSDKVersion (/home/goldenharsh/.nvm/versions/node/v22.22.2/lib/node_modules/firebase-tools/lib/deploy/functions/runtimes/node/versioning.js:79:32)
+    at Delegate.validate (/home/goldenharsh/.nvm/versions/node/v22.22.2/lib/node_modules/firebase-tools/lib/deploy/functions/runtimes/node/index.js:85:20)
+    at FunctionsEmulator.discoverTriggers (/home/goldenharsh/.nvm/versions/node/v22.22.2/lib/node_modules/firebase-tools/lib/emulator/functionsEmulator.js:352:35)
+    at async FunctionsEmulator.loadTriggers (/home/goldenharsh/.nvm/versions/node/v22.22.2/lib/node_modules/firebase-tools/lib/emulator/functionsEmulator.js:399:34)
+[debug] [2026-08-10T19:57:09.232Z] > [functions] package.json contents: {
+  "name": "functions",
+  "scripts": {
+    "lint": "eslint --ext .js,.ts .",
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "shell": "npm run build && firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^5.12.0",
+    "@typescript-eslint/parser": "^5.12.0",
+    "eslint": "^8.9.0",
+    "eslint-config-google": "^0.14.0",
+    "eslint-plugin-import": "^2.25.4",
+    "firebase-functions-test": "^3.4.1",
+    "typescript": "^6.0.0"
+  },
+  "private": true
+}
+[debug] [2026-08-10T19:57:09.236Z] Building nodejs source
+[debug] [2026-08-10T19:57:09.239Z] Failed to find version of module node: reached end of search path /home/goldenharsh/reschedule-widget/functions/node_modules
+[warn] ⚠  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-08-10T19:57:09.294Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-08-10T19:57:09.333Z] Found firebase-functions binary at '/home/goldenharsh/reschedule-widget/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8186
+
+[debug] [2026-08-10T19:57:10.466Z] Got response from /__/functions.yaml {"endpoints":{"testFunction":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"callableTrigger":{},"entryPoint":"testFunction"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[info] ✔  functions: Loaded functions definitions from source: testFunction. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: testFunction."}}
+[debug] [2026-08-10T20:05:11.706Z] File /home/goldenharsh/reschedule-widget/functions/src/index.ts changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File /home/goldenharsh/reschedule-widget/functions/src/index.ts changed, reloading triggers"}}
+[debug] [2026-08-10T20:05:12.827Z] Validating nodejs source
+[debug] [2026-08-10T20:05:16.063Z] > [functions] package.json contents: {
+  "name": "functions",
+  "scripts": {
+    "lint": "eslint --ext .js,.ts .",
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "shell": "npm run build && firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^5.12.0",
+    "@typescript-eslint/parser": "^5.12.0",
+    "eslint": "^8.9.0",
+    "eslint-config-google": "^0.14.0",
+    "eslint-plugin-import": "^2.25.4",
+    "firebase-functions-test": "^3.4.1",
+    "typescript": "^6.0.0"
+  },
+  "private": true
+}
+[debug] [2026-08-10T20:05:16.064Z] Building nodejs source
+[debug] [2026-08-10T20:05:16.065Z] Failed to find version of module node: reached end of search path /home/goldenharsh/reschedule-widget/functions/node_modules
+[warn] ⚠  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-08-10T20:05:16.108Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-08-10T20:05:16.134Z] Found firebase-functions binary at '/home/goldenharsh/reschedule-widget/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8399
+
+[debug] [2026-08-10T20:05:17.280Z] Got response from /__/functions.yaml {"endpoints":{"testFunction":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"callableTrigger":{},"entryPoint":"testFunction"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[info] ✔  functions: Loaded functions definitions from source: testFunction. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: testFunction."}}
