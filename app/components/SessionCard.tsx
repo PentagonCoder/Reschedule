@@ -4,13 +4,15 @@ import { useState } from "react";
 import { Session, RescheduleReason, RescheduleRequest, RescheduleResponse } from "../types/session";
 import { httpsCallable } from "firebase/functions";
 import { functions } from "../lib/firebase";
-import { signInWithEmailAndPassword } from "firebase/auth";
-import { auth } from "../lib/firebase";
+
+// import { signInWithEmailAndPassword } from "firebase/auth";
+// import { auth } from "../lib/firebase";
 
 export function SessionCard({ session }: { session: Session }) {
   const [isRescheduleOpen, setIsRescheduleOpen] = useState(false);
   const [newSlot, setNewSlot] = useState("");
   const [reason, setReason] = useState<RescheduleReason>("Conflict");
+  const [message, setMessage] = useState("");
 
   async function handleReschedule(): Promise<RescheduleResponse> {
 
@@ -52,6 +54,8 @@ export function SessionCard({ session }: { session: Session }) {
       console.log(response.data.error);
       return { success: false, error: response.data.error };
     }
+    setMessage("Reschedule request submitted successfully");
+    setIsRescheduleOpen(false);
     return response.data;
   }
 
@@ -61,6 +65,7 @@ export function SessionCard({ session }: { session: Session }) {
       <p>Teacher: {session.teacherName}</p>
       <p>Date & Time: {new Date(session.datetime).toISOString()}</p>
       <p>Status: {session.status}</p>
+      {message && <p>{message}</p>}
     
       <button onClick={() => setIsRescheduleOpen(true)}>Request Reschedule</button>
       {

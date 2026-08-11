@@ -50,9 +50,31 @@ export const requestReschedule = onCall(
       }
       
       const { sessionId, newSlot, reason } = request.data as RescheduleRequest;
-
       if (!sessionId || !newSlot || !reason) {
         return { success: false, error: "Missing required fields" };
+      }
+      if (
+        typeof sessionId !== "string" ||
+        typeof newSlot !== "string" ||
+        typeof reason !== "string"
+      ) {
+        return {
+          success: false,
+          error: "Invalid request data"
+        };
+      }
+      const validReasons = [
+        "Conflict",
+        "Illness",
+        "Time zone",
+        "Other"
+      ];
+
+      if (!validReasons.includes(reason)) {
+        return {
+          success: false,
+          error: "Invalid reschedule reason"
+        };
       }
       try{
         const session = await findSession(sessionId);
