@@ -62,12 +62,21 @@ async function handleReschedule(): Promise<RescheduleResponse> {
     const response = await callable(request);
     
     if (!response.data.success) {
-      console.log(response.data.error);
-      return { success: false, error: response.data.error };
+      const errorMessage =
+        response.data.error ?? "Reschedule request failed";
+
+      setMessage(errorMessage);
+
+      return {
+        success: false,
+        error: errorMessage,
+      };
     }
+
     setMessage("Reschedule request submitted successfully");
     setIsRescheduleOpen(false);
     return response.data;
+    
   }catch (error) {
     console.error(error);
 
