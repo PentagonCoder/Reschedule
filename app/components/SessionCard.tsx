@@ -4,13 +4,15 @@ import { useState } from "react";
 import { Session, RescheduleReason, RescheduleRequest, RescheduleResponse } from "../types/session";
 import { httpsCallable } from "firebase/functions";
 import { functions } from "../lib/firebase";
+import { signInWithEmailAndPassword } from "firebase/auth";
+import { auth } from "../lib/firebase";
 
 export function SessionCard({ session }: { session: Session }) {
   const [isRescheduleOpen, setIsRescheduleOpen] = useState(false);
   const [newSlot, setNewSlot] = useState("");
   const [reason, setReason] = useState<RescheduleReason>("Conflict");
 
-  function handleReschedule(): RescheduleResponse {
+  async function handleReschedule(): Promise<RescheduleResponse> {
 
     if (!newSlot) {
       console.log("New slot is required");
@@ -39,16 +41,25 @@ export function SessionCard({ session }: { session: Session }) {
       newSlot: selectedSlot.toISOString(),
       reason,
     };
+    const callable = httpsCallable<
+      RescheduleRequest,
+      RescheduleResponse
+    >(functions, "requestReschedule");
     console.log("Reschedule Request:", request);
-    console.log("Submitting...");
-    return { success: true };
+    const response = await callable(request);
+
+    if (!response.data.success) {
+      console.log(response.data.error);
+      return { success: false, error: response.data.error };
+    }
+    return response.data;
   }
 
   return (
     <div>
       <h2>{session.subject}</h2>
       <p>Teacher: {session.teacherName}</p>
-      <p>Date & Time: {new Date(session.datetime).toLocaleString()}</p>
+      <p>Date & Time: {new Date(session.datetime).toISOString()}</p>
       <p>Status: {session.status}</p>
     
       <button onClick={() => setIsRescheduleOpen(true)}>Request Reschedule</button>

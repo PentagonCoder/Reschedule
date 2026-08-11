@@ -1,11 +1,22 @@
+import { getFirestore } from "firebase-admin/firestore";
 import { Session } from "./types";
+
+const db = getFirestore();
 
 export async function findSession(
   sessionId: string
-): Promise<Session> {
+): Promise<Session | null> {
+  const doc = await db
+    .collection("sessions")
+    .doc(sessionId)
+    .get();
+
+  if (!doc.exists) {
+    return null;
+  }
+
   return {
-    id: sessionId,
-    userId: "user123",
-    datetime: "2026-08-20T10:00:00Z"
+    id: doc.id,
+    ...(doc.data() as Omit<Session, "id">),
   };
 }

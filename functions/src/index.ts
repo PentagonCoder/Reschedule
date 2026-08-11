@@ -30,8 +30,11 @@ setGlobalOptions({ maxInstances: 10 });
 //   logger.info("Hello logs!", {structuredData: true});
 //   response.send("Hello from Firebase!");
 // });
-
+import { initializeApp } from "firebase-admin/app";
+import { getFirestore } from "firebase-admin/firestore";
 import { onCall } from "firebase-functions/v2/https";
+initializeApp();
+const db = getFirestore();
 import {
   RescheduleRequest,
   RescheduleResponse
@@ -41,17 +44,24 @@ import { findSession } from "./sessions";
 
 export const requestReschedule = onCall(
     async (request): Promise<RescheduleResponse> => {
-        
+  
       if(!request.auth) {
         return { success: false, error: "User not authenticated" };
       }
       
       const { sessionId, newSlot, reason } = request.data as RescheduleRequest;
+
       if (!sessionId || !newSlot || !reason) {
         return { success: false, error: "Missing required fields" };
       }
       try{
         const session = await findSession(sessionId);
+        if(!session) {
+          return {
+            success: false,
+            error: "Session not found"
+          };
+        }
 
         if (session.userId !== request.auth.uid) {
           return {
@@ -81,6 +91,16 @@ export const requestReschedule = onCall(
           error: "Reschedule must be at least 2 hours in advance"
         }
       }
+
+      // ACTUALLY UPDATE FIRESTORE
+        await db
+          .collection("sessions")
+          .doc(sessionId)
+          .update({
+            datetime: selectedSlot.toISOString(),
+            rescheduleReason: reason,
+            updatedAt: new Date().toISOString(),
+          });
 
       return {
         success: true

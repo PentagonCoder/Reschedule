@@ -1,5 +1,6 @@
 import { SessionCard } from "./components/SessionCard";
 import { Session } from "./types/session";
+import { LoginButton } from "./components/LoginButton";
 
 export default function Home() {
   const sessions : Session[] = [
@@ -27,9 +28,12 @@ export default function Home() {
 ];
   return(
   <div>
+    <h1>Upcoming Sessions</h1>
+    <LoginButton />
     {sessions.map((session)=>(
       <SessionCard key={session.id} session={session} />
     ))}
+    
   </div>
   )  
 }
